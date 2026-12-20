@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --doan-blue: #0066b3;
+  --doan-blue-dark: #00529b;
+  --doan-red: #d9232e;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
